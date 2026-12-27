@@ -23,6 +23,8 @@ intake workflow could work.
 The screenshots are from the verified local application using synthetic data
 and the deterministic demo provider. There is no hosted public demo.
 
+[Work through a café food-waste example on AIONEX](https://aionex-ai.com/en/projects/ecologic/). Start with a single observation, then add counts of meals prepared and sold. Check which questions the extra data resolves. The online example is separate from this preview.
+
 ## Why this project exists
 
 Environmental observations often begin as unstructured notes: a leak, an energy
